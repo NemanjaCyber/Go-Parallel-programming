@@ -1,0 +1,14 @@
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\build\CSharpArray.exe
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\build\CSharpArray.deps.json
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\build\CSharpArray.runtimeconfig.json
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\build\CSharpArray.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\build\CSharpArray.pdb
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.AssemblyInfoInputs.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.AssemblyInfo.cs
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.csproj.CoreCompileInputs.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\refint\CSharpArray.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.pdb
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\CSharpArray.genruntimeconfig.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpArray\obj\Release\net8.0\ref\CSharpArray.dll

@@ -1,0 +1,14 @@
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\build\CSharpSort.exe
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\build\CSharpSort.deps.json
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\build\CSharpSort.runtimeconfig.json
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\build\CSharpSort.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\build\CSharpSort.pdb
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.AssemblyInfoInputs.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.AssemblyInfo.cs
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.csproj.CoreCompileInputs.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\refint\CSharpSort.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.pdb
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\CSharpSort.genruntimeconfig.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpSort\obj\Release\net8.0\ref\CSharpSort.dll

@@ -1,0 +1,1 @@
+niz ima 50 331 648 integer elemenata 1-ce, gde su prva tri el 2 1 2, i poslednja tri 1 2 2, da bi se pratilo konkretnoizvrsenje

@@ -1,0 +1,14 @@
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.AssemblyInfoInputs.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.AssemblyInfo.cs
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.csproj.CoreCompileInputs.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\build\CSharpThread.exe
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\build\CSharpThread.deps.json
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\build\CSharpThread.runtimeconfig.json
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\build\CSharpThread.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\build\CSharpThread.pdb
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\refint\CSharpThread.dll
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.pdb
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\CSharpThread.genruntimeconfig.cache
+C:\Users\Nemanja Stojadinovic\Desktop\C# examplees\CSharpThread\obj\Release\net8.0\ref\CSharpThread.dll

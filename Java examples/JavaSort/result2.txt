@@ -1,0 +1,12 @@
+ECHO is off.
+Java 
+### No Multithreading 
+Vreme izvrsenja (bez niti): 27220913401 ns
+Vreme izvrsenja (bez niti): 26377880101 ns
+Vreme izvrsenja (bez niti): 26238502600 ns
+Vreme izvrsenja (bez niti): 26580581200 ns
+Vreme izvrsenja (bez niti): 26014134100 ns
+Vreme izvrsenja (bez niti): 26073475900 ns
+Vreme izvrsenja (bez niti): 25987882800 ns
+### Threading with 1 thread 
+Vreme izvrsenja 21617271501 ns

@@ -1,0 +1,50 @@
+ECHO is off.
+Go 
+### No Multithreading 
+Vreme izvrsenja 8208363300 ns
+Vreme izvrsenja 8279440500 ns
+Vreme izvrsenja 8202801900 ns
+Vreme izvrsenja 8203236900 ns
+Vreme izvrsenja 8214406000 ns
+Vreme izvrsenja 8203636500 ns
+Vreme izvrsenja 8201017000 ns
+### Threading with 1 thread 
+Vreme izvrsenja 8212333800 ns
+Vreme izvrsenja 8248355300 ns
+Vreme izvrsenja 8231457400 ns
+Vreme izvrsenja 8194646600 ns
+Vreme izvrsenja 8190307500 ns
+Vreme izvrsenja 8190745100 ns
+Vreme izvrsenja 8188785900 ns
+### Multithreading with 2 threads 
+Vreme izvrsenja 2107721800 ns
+Vreme izvrsenja 2082920700 ns
+Vreme izvrsenja 2186533300 ns
+Vreme izvrsenja 2090166000 ns
+Vreme izvrsenja 2087712400 ns
+Vreme izvrsenja 2105697000 ns
+Vreme izvrsenja 2063045500 ns
+### Multithreading with 4 threads 
+Vreme izvrsenja 553968700 ns
+Vreme izvrsenja 554280300 ns
+Vreme izvrsenja 605513400 ns
+Vreme izvrsenja 584175500 ns
+Vreme izvrsenja 584435800 ns
+Vreme izvrsenja 547899000 ns
+Vreme izvrsenja 574321600 ns
+### Multithreading with 8 threads 
+Vreme izvrsenja 271185700 ns
+Vreme izvrsenja 274680500 ns
+Vreme izvrsenja 258934500 ns
+Vreme izvrsenja 270623900 ns
+Vreme izvrsenja 254458600 ns
+Vreme izvrsenja 258627900 ns
+Vreme izvrsenja 265191100 ns
+### Multithreading with 16 threads 
+Vreme izvrsenja 140642400 ns
+Vreme izvrsenja 153421100 ns
+Vreme izvrsenja 143506500 ns
+Vreme izvrsenja 144457100 ns
+Vreme izvrsenja 151380200 ns
+Vreme izvrsenja 148191900 ns
+Vreme izvrsenja 146962200 ns

@@ -1,0 +1,50 @@
+ECHO is off.
+Java 
+### No Multithreading 
+Vreme izvrsenja: 19178623800 ns
+Vreme izvrsenja: 18813197400 ns
+Vreme izvrsenja: 16082533900 ns
+Vreme izvrsenja: 19486811700 ns
+Vreme izvrsenja: 19371771100 ns
+Vreme izvrsenja: 19764359900 ns
+Vreme izvrsenja: 19230075600 ns
+### Threading with 1 thread 
+Vreme izvrsenja: 19203661200 ns
+Vreme izvrsenja: 19273344500 ns
+Vreme izvrsenja: 19061208300 ns
+Vreme izvrsenja: 19059372500 ns
+Vreme izvrsenja: 19050652700 ns
+Vreme izvrsenja: 19491629300 ns
+Vreme izvrsenja: 19952432800 ns
+### Multithreading with 2 threads 
+Vreme izvrsenja: 5183882600 ns
+Vreme izvrsenja: 4788651900 ns
+Vreme izvrsenja: 4820896600 ns
+Vreme izvrsenja: 5466646000 ns
+Vreme izvrsenja: 5216143000 ns
+Vreme izvrsenja: 5397023200 ns
+Vreme izvrsenja: 5496905200 ns
+### Multithreading with 4 threads 
+Vreme izvrsenja: 1941062000 ns
+Vreme izvrsenja: 1936043700 ns
+Vreme izvrsenja: 1852110200 ns
+Vreme izvrsenja: 2118700800 ns
+Vreme izvrsenja: 1989725800 ns
+Vreme izvrsenja: 1949720900 ns
+Vreme izvrsenja: 2482366300 ns
+### Multithreading with 8 threads 
+Vreme izvrsenja: 1111498100 ns
+Vreme izvrsenja: 1004049100 ns
+Vreme izvrsenja: 999189900 ns
+Vreme izvrsenja: 1022743800 ns
+Vreme izvrsenja: 1224085700 ns
+Vreme izvrsenja: 1032200600 ns
+Vreme izvrsenja: 1168544000 ns
+### Multithreading with 16 threads 
+Vreme izvrsenja: 729685500 ns
+Vreme izvrsenja: 689677700 ns
+Vreme izvrsenja: 703930200 ns
+Vreme izvrsenja: 689721300 ns
+Vreme izvrsenja: 726133300 ns
+Vreme izvrsenja: 672494900 ns
+Vreme izvrsenja: 661818800 ns

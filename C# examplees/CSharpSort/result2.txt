@@ -1,0 +1,14 @@
+ECHO is off.
+C# 
+### No Multithreading 
+Vreme izvrsenja: 26341290400 ns
+Vreme izvrsenja: 26805760200 ns
+Vreme izvrsenja: 26350727800 ns
+Vreme izvrsenja: 26321704800 ns
+Vreme izvrsenja: 26284871600 ns
+Vreme izvrsenja: 26597262200 ns
+Vreme izvrsenja: 26445485700 ns
+### Threading with 1 thread 
+Vreme izvrsenja: 34845622500 ns
+Vreme izvrsenja: 33602546700 ns
+Vreme izvrsenja: 33787875200 ns

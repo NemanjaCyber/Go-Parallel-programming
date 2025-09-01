@@ -1,0 +1,50 @@
+ECHO is off.
+C# 
+### No Multithreading 
+Vreme izvrsenja: 34731928000 ns
+Vreme izvrsenja: 34541710300 ns
+Vreme izvrsenja: 34268709300 ns
+Vreme izvrsenja: 33943857500 ns
+Vreme izvrsenja: 33498181100 ns
+Vreme izvrsenja: 33605861900 ns
+Vreme izvrsenja: 37592812400 ns
+### Threading with 1 thread 
+Vreme izvrsenja: 35925215500 ns
+Vreme izvrsenja: 33790866900 ns
+Vreme izvrsenja: 36101432000 ns
+Vreme izvrsenja: 34429288400 ns
+Vreme izvrsenja: 37418163800 ns
+Vreme izvrsenja: 33211341000 ns
+Vreme izvrsenja: 34546516000 ns
+### Multithreading with 2 threads 
+Vreme izvrsenja: 19564901300 ns
+Vreme izvrsenja: 18091326500 ns
+Vreme izvrsenja: 18122511300 ns
+Vreme izvrsenja: 18425214200 ns
+Vreme izvrsenja: 18670273100 ns
+Vreme izvrsenja: 18790804100 ns
+Vreme izvrsenja: 19079081700 ns
+### Multithreading with 4 threads 
+Vreme izvrsenja: 9842264000 ns
+Vreme izvrsenja: 9424268200 ns
+Vreme izvrsenja: 9608083300 ns
+Vreme izvrsenja: 9100648900 ns
+Vreme izvrsenja: 9798649400 ns
+Vreme izvrsenja: 9794743500 ns
+Vreme izvrsenja: 9552399300 ns
+### Multithreading with 8 threads 
+Vreme izvrsenja: 7718854300 ns
+Vreme izvrsenja: 7731922200 ns
+Vreme izvrsenja: 7798082400 ns
+Vreme izvrsenja: 7761441700 ns
+Vreme izvrsenja: 7920327300 ns
+Vreme izvrsenja: 7641700800 ns
+Vreme izvrsenja: 7727023200 ns
+### Multithreading with 16 threads 
+Vreme izvrsenja: 7862009600 ns
+Vreme izvrsenja: 7880907900 ns
+Vreme izvrsenja: 7761304400 ns
+Vreme izvrsenja: 7806116800 ns
+Vreme izvrsenja: 7788688900 ns
+Vreme izvrsenja: 7855186100 ns
+Vreme izvrsenja: 7708531500 ns
